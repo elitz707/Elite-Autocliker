@@ -1,7 +1,7 @@
 # ELITE Autoclicker
 
-A Windows Tkinter autoclicker with configurable click intervals, repeat
-counts, a global keyboard hotkey, and a manual GitHub release update check.
+A Windows auto clicker with configurable click intervals, repeat
+counts, a global keyboard hotkey and dark and light theme modes
 
 Current version: **1.1.0**
 
@@ -10,15 +10,11 @@ Current version: **1.1.0**
 - Set the interval using hours, minutes, seconds, and milliseconds.
 - Repeat a chosen number of clicks or continue until stopped.
 - Choose a keyboard key to toggle clicking globally.
-- Switch between Light and Dark themes; your choice is remembered per user.
+- Switch between Light and Dark themes;
 - Select **Check for updates** to check the latest GitHub release and open its
   release page. Updates are not downloaded or installed automatically.
-- Hotkey and theme settings are saved per Windows user under
-  `%LOCALAPPDATA%\Elite Autoclicker\settings.json`.
 - Use the **Stop** button or configured hotkey to stop an infinite run.
 
-The mouse-corner failsafe is disabled. Choose a hotkey and keep the app's
-**Stop** button available before starting an infinite run.
 
 ## Run from source
 
